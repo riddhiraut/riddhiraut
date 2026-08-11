@@ -1,6 +1,6 @@
-<img width="360" height="360" alt="ket" src="https://github.com/user-attachments/assets/4cb6bb70-a414-411c-82f2-a5346062d164" />
-
-## Hi, I'm Riddhi 🍀
+<p align="center">
+  <img width="360" height="360" alt="ket-removebg-preview" src="https://github.com/user-attachments/assets/5c201c66-1f74-414b-94e4-6e8d18a83ab5" />
+</p>
 
 <!--
 **riddhiraut/riddhiraut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
