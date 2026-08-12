@@ -1,8 +1,9 @@
 <p align="center">
-  <img width="360" height="270" alt="Untitled drawing" src="https://github.com/user-attachments/assets/b0932f8a-0c22-48f0-8596-480be1f233a6" />
+  <img alt="ket-Photoroom" src="https://github.com/user-attachments/assets/26261eaf-e55b-48fd-b566-9296affaa3c9" />
+
 </p>
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=7FD305&center=true&width=435&lines=Hi%2C+I'm+Riddhi+%3A)" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=93B91E&center=true&width=435&lines=Hi%2C+I'm+Riddhi+%3A)" alt="Typing SVG" /></a>
 </div>
 <!--
 **riddhiraut/riddhiraut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
